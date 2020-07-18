@@ -1,6 +1,6 @@
 # AutoIt Interpreter - An Overview
 
-[⮨ Back to the Index](wiki/Home.md) | [➤ Installation Guide](wiki/2-installation.md)
+[⮨ Back to the Index](Home) | [➤ Installation Guide](Installation)
 
 The main goals of this repository are:
 
@@ -43,7 +43,7 @@ This is answered quite easily:
 
 1. Most of these screenshots haven been taken from Virtual Machines with limited processing power and resources.
 
-2. By using the [command line option `-t`  (or `--telemetry`)](wiki/3-usage.md) we can inspect why the interpreter takes this much time:
+2. By using the [command line option `-t`  (or `--telemetry`)](Usage) we can inspect why the interpreter takes this much time:
 
     ![](images/hello-world-telemetry.png)
 
@@ -64,15 +64,15 @@ Most core functions have been implemented for Windows, Linux and MacOS ([see thi
 
 However, one future goal is to move away from Windows APIs towards cross-platform solutions - even if this might result in a loss of backwards compatibility.
 
-The [Features page](wiki/4-features.md) contains a more detailed enumeration of all currently implemented AutoIt3 constructs and features. You can also check out the current [implementation status](/unknown6656/AutoIt-Interpreter/projects/1) of the AutoIt Interpreter.
+The [Features page](Features) contains a more detailed enumeration of all currently implemented AutoIt3 constructs and features. You can also check out the current [implementation status](/unknown6656/AutoIt-Interpreter/projects/1) of the AutoIt Interpreter.
 
 ## 3. Extensibility of the AutoIt3 Interpreter
 
 The Interpreter has been re-designed from the ground up with an early focus on extensibility. It therefore comes with a modular plugin system, allowing developers to create plugins which can provide the AutoIt Interpreter with custom macros, variables, native/built-in functions, directives, and custom syntax constructs.
 
-The AutoIt Interpreter comes already shipped with some custom syntactic and functional extensions, the documentation of which can be found on the [extended features page](wiki/5-features-extended.md).
+The AutoIt Interpreter comes already shipped with some custom syntactic and functional extensions, the documentation of which can be found on the [extended features page](Extendended-Features).
 
-Check out the [Extensibility page](wiki/6-extensibility.md) for an explanation of the plugin system. If you want to create, we highly recommend you to read through the [tutorial for creating your own plugin](7-tutorial-create-plugin.md).
+Check out the [Extensibility page](Extensibility.md) for an explanation of the plugin system. If you want to create, we highly recommend you to read through the [tutorial for creating your own plugin](Tutorial-Create-Plugin).
 
 
 <!--
