@@ -11,8 +11,7 @@ COMMAND LINE OPTIONS:
   -N, --no-plugins       (Default: false) Prevent the loading of interpreter plugins.
   -s, --strict           (Default: false) Support only strict Au3-features and -syntax.
   -e, --ignore-errors    (Default: false) Ignores syntax and evaluation errors during parsing (unsafe!).
-  -t, --telemetry        (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will
-                         automatically set this flag.
+  -t, --telemetry        (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will automatically set this flag.
   -v, --verbosity        (Default: n) The interpreter's verbosity level. (q=quiet, n=normal, v=verbose)
   -l, --lang             (Default: en) The CLI language code to be used by the compiler.
   --help                 Display this help screen.

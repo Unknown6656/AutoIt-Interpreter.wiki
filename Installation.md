@@ -2,7 +2,15 @@
 
 [⮜ Overview](Overview) | [⮨ Back to the Index](Home) | [➤ Usage](Usage)
 
-This article contains a walk-through for using the AutoIt Interpreter either from source or as downloaded binaries.
+This article contains a walk-through for using the AutoIt Interpreter either from source or as downloaded binaries.<br/>Contents of this article:
+
+- [1a) Prerequisites (_without_ Visual Studio installed)](#1a-prerequisites-without-visual-studio-installed)
+- [1b) Prerequisites (_with_ Visual Studio installed)](1b-prerequisites-with-visual-studio-installed)
+- [2) Download and Build](#2-download-and-build)
+
+- [3) Run](#3-run)
+
+----------------
 
 As the Interpreter is based on the .NET Core Framework, you have to download that first. At the time of writing this article (JUN-2020), the Interpreter uses a preview version of .NET 5, however, this might differ in later iterations.
 
@@ -18,8 +26,7 @@ As the Interpreter is based on the .NET Core Framework, you have to download tha
 
 4. Choose your target platform from the category **'.NET SDK'**. This download contains the fully-fledged .NET Core Runtime Environment and Software Development Kit (SDK) which is required to build the AutoIt Interpreter from source (Marked as annotation `[1]` in the image below).
 
-    **Alternatively:** Should you not want to download the full Runtime and SDK, please select the appropriate installers from the  category **'.NET Runtime'** (See annotation `[2]` in the image below).
-    **Important: If you are on Windows, you must also download the 'Desktop Runtime' for COM-Interfaces and GUI Functions to work** (annotation `[3]`).
+    **Alternatively:** Should you not want to download the full Runtime and SDK, please select the appropriate installers from the  category **'.NET Runtime'** (See annotation `[2]` in the image below).<br/>**Important: If you are on Windows, you must also download the 'Desktop Runtime' for COM-Interfaces and GUI Functions to work** (annotation `[3]`).
 
     ![](images/installation-3.png)
 
