@@ -1,6 +1,6 @@
 ![Banner image](images/banner.png)
 
-# Welcome to the AutoIt-Interpreter wiki!
+# Welcome to the AutoIt-Interpreter Wiki!
 
 This repository is home to _two_ AutoIt Interpreter projects:
 
@@ -18,26 +18,12 @@ This repository is home to _two_ AutoIt Interpreter projects:
 This Wiki will document the features and usage of the **new** AutoIt3 Interpreter.
 The following list represents the Wiki's structure:
 
-- Overview
-- Command Line Usage / Reference
-- Interpreter Features
-- Extended Features
-- Extensibility
-- Developing your own Plugin
-- Contributing to the project
+- [Overview](1-overview.md)
+- [Setting Up / First Steps](2-installation.md)
+- [Command Line Usage / Reference](3-usage.md)
+- [Interpreter Features](4-features.md)
+- [Extended Features](5-features-extended.md)
+- [Extensibility](6-extensibility.md)
+- [Tutorial: Developing your own Plugin](7-tutorial-create-plugin.md)
+- [Contributing to the project](8-contributing.md)
 - Useful Links / References
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

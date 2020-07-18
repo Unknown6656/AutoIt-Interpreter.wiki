@@ -1,10 +1,10 @@
 -------
-[Wiki Home](https://github.com/Unknown6656/AutoIt-Interpreter/wiki) |
-[Repository Home](https://github.com/Unknown6656/AutoIt-Interpreter/) |
-[Releases](https://github.com/Unknown6656/AutoIt-Interpreter/releases) |
-[Issues](https://github.com/Unknown6656/AutoIt-Interpreter/issues) |
-[Pull Requests](https://github.com/Unknown6656/AutoIt-Interpreter/pulls) |
-[Projects](https://github.com/Unknown6656/AutoIt-Interpreter/projects)
+[Wiki Home](/Unknown6656/AutoIt-Interpreter/wiki) |
+[Repository Home](/Unknown6656/AutoIt-Interpreter/) |
+[Releases](/Unknown6656/AutoIt-Interpreter/releases) |
+[Issues](/Unknown6656/AutoIt-Interpreter/issues) |
+[Pull Requests](/Unknown6656/AutoIt-Interpreter/pulls) |
+[Projects](/Unknown6656/AutoIt-Interpreter/projects)
 
 <img src="images/works-on-my-machine.png" alt="Works on my machine" height="100px">
 
