@@ -1,4 +1,4 @@
-![Banner image](/images/banner.png)
+![Banner image](../images/banner.png)
 
 # Welcome to the AutoIt-Interpreter wiki!
 
@@ -24,4 +24,4 @@ This Wiki will document the features and usage of the **new** AutoIt3 Interprete
 
 
 <hr/>
-![Works on my machine](/images/works-on-my-machine.png)
+![Works on my machine](../images/works-on-my-machine.png)
