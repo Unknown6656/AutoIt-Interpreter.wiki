@@ -29,13 +29,13 @@ EndFunc
 ```
 This table lists the execution results:
 
-| Execution Environment       | Screenshot                          |
-| --------------------------- | ----------------------------------- |
-| SciTE Editor (Ground Truth) | ![](images/hello-world-scite.png)   |
-| Windows CMD                 | ![](images/hello-world-windows.png) |
-| Linux Mint 18 Sarah         | ![](images/hello-world-linux.png)   |
-| Linux WSL (Ubuntu)          | ![](images/hello-world-wsl.png)     |
-| MacOS X Mojave              | ![](images/hello-world-macos.png)   |
+| Execution Environment                     | Screenshot                          |
+| ----------------------------------------- | ----------------------------------- |
+| SciTE Editor (Ground Truth)               | ![](images/hello-world-scite.png)   |
+| Windows CMD                               | ![](images/hello-world-windows.png) |
+| Linux Mint 18 Sarah<br/>(Virtual Machine) | ![](images/hello-world-linux.png)   |
+| Linux WSL (Ubuntu)                        | ![](images/hello-world-wsl.png)     |
+| MacOS X Mojave<br/>(Virtual Machine)      | ![](images/hello-world-macos.png)   |
 
 At this point, one might rightfully wonder why it takes **three to eight seconds** to run a simple 'Hello World'-script!?
 
@@ -74,44 +74,3 @@ The AutoIt Interpreter comes already shipped with some custom syntactic and func
 
 Check out the [Extensibility page](Extensibility.md) for an explanation of the plugin system. If you want to create, we highly recommend you to read through the [tutorial for creating your own plugin](Tutorial-Create-Plugin).
 
-
-<!--
-
-### Built-in extensions
-
-[TODO]
-### Custom extensions/plugins
-[TODO]
-
-The AutoIt3 Interpreter is designed to be modular and can be extended in multiple ways:
-
-#### 1) Language packs
-If you wish to add a new language pack to the interpreter, create a new JSON file and name it `lang-xx.json`, where `xx` is the two-digit country/language code.
-The JSON file must contain the `"meta"`- and `"strings"`-sections as follows:
-```json
-{
-    "meta": {
-        "code": "xx",
-        "name": "my_language",
-        "beta": true
-    },
-    "strings": {
-        /* ... */
-    }
-}
-```
-Save the JSON language pack file to the folder `lang/` in order for them to be used by the Interpreter.
-The language pack can be used as follows:
-```bash
-$ autoit3 -l xx [....]
-```
-
-A list of all required strings for a complete JSON language pack can be found inside existing language packs.
-
-#### 2) Parser extensions
-[TODO]
-
-#### 3) Include resovlers
-[TODO]
-
--->
