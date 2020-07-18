@@ -1,5 +1,5 @@
 -------
-[Wiki Home](/Unknown6656/AutoIt-Interpreter/wiki) |
+[Wiki Home](wiki/Home.md) |
 [Repository Home](/Unknown6656/AutoIt-Interpreter/) |
 [Releases](/Unknown6656/AutoIt-Interpreter/releases) |
 [Issues](/Unknown6656/AutoIt-Interpreter/issues) |

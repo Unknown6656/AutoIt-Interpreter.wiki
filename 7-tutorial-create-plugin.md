@@ -1,3 +1,3 @@
 # Tutorial - Creating a Plugin/Extension
 
-[⮜ Extensibility](6-extensibility.md) | [⮨ Back to the Index](Home.md) | [➤ Contributing](8-contributing.md)
+[⮜ Extensibility](wiki/6-extensibility.md) | [⮨ Back to the Index](wiki/Home.md) | [➤ Contributing](wiki/8-contributing.md)
