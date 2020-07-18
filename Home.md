@@ -1,4 +1,4 @@
-![Banner image](https://github.com/Unknown6656/AutoIt-Interpreter/raw/master/new/artwork/banner.png)
+![Banner image](assets/banner.png)
 
 # Welcome to the AutoIt-Interpreter wiki!
 
@@ -20,3 +20,8 @@ This Wiki will document the features and usage of the **new** AutoIt3 Interprete
 
 
 [TODO]
+
+
+
+<hr/>
+![](assets/works-on-my-machine.png)
