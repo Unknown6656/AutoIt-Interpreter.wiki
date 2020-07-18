@@ -11,17 +11,33 @@ This repository is home to _two_ AutoIt Interpreter projects:
 
  2. [The "old" **AutoIt++ Interpiler** written in 2018 (discontinued).](old/readme.md)
     <br/>
-    This interpiler compiles AutoIt++-Code (a superset of AutoIt3) into CIL-code, which can be executed on any platform supporting .NET.
+    This Interpiler compiles AutoIt++-Code (a superset of AutoIt3) into CIL-code, which can be executed on any platform supporting .NET.
     <br/>
-    Truth be told, the interpiler is not super stable on non-Windows platforms, and has therefore been discontinued.
+    Truth be told, the Interpiler is not super stable on non-Windows platforms, and has therefore been discontinued.
 
 This Wiki will document the features and usage of the **new** AutoIt3 Interpreter.
+The following list represents the Wiki's structure:
+
+- Overview
+- Command Line Usage / Reference
+- Interpreter Features
+- Extended Features
+- Extensibility
+- Developing your own Plugin
+- Contributing to the project
+- Useful Links / References
 
 
 
-[TODO]
 
 
 
-<hr/>
-![Works on my machine](images/works-on-my-machine.png)
+
+
+
+
+
+
+
+
+
