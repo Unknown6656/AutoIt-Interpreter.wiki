@@ -16,7 +16,7 @@ COMMAND LINE OPTIONS:
   -l, --lang             (Default: en) The CLI language code to be used by the compiler.
   --help                 Display this help screen.
   --version              Display version information.
-  value pos. 0           Required. The file path to the AutoIt-3 srcript.
+  value pos. 0           Required. The file path to the AutoIt-3 script.
 ```
 
 Let's go through the command line options one-by-one:
