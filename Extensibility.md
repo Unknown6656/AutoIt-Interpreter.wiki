@@ -17,12 +17,32 @@ A more detailed guide to already built-in extensions and functionality can be fo
 The AutoIt Interpreter currently supports a wide range of extensions / plugins:
 
 - **Custom CLI language packs**<br/>Custom language packs can change various text elements of the command line interface (CLI). This usually contains various error and warning messages -- but not the direct output of the executed AutoIt-script.
-- **Directive processors**<br/>[TODO]
-- **Statement processors**<br/>[TODO]
-- **Line processors**<br/>[TODO]
-- **Include resolvers**<br/>[TODO]
-- **Pragma processors**<br/>[TODO]
-- **Function providers**<br/>[TODO]
+
+- **Directive processors**<br/>Directives start with the pound sign (`#`) and usually contain meta-instructions not strictly semantically related to the script's execution. Examples for directives are [`#include "..."`](https://www.autoitscript.com/autoit3/docs/keywords/include.htm) and [`#cs` or `#ce`](https://www.autoitscript.com/autoit3/docs/keywords/comments-start.htm).
+
+    Custom directive processors allow developers to introduce a processing logic their own directives, e.g. `#my_dirctive`.
+
+- **Pragma processors**<br/>Pragma processors are a special sub-class of directive processors. Instead of handling an entire directive, they only process the values given to a `#pragma [...]`-directive.
+    The AutoIt specification only supports `compile` as valid `#pragma`-option, however, maybe some developers would like to extend the `#pragma`-directive with their own options.
+
+- **Include resolvers**<br/>Include resolvers are components which provide the Interpreter with a resolved script given an unresolvable file name. These resolvers get called when a command line invocation of the Interpreter or an `#include "..."`-directive points towards an invalid file.
+
+    The AutoIt3 Interpreter ships with the following include resolvers as default:
+
+    - **UNC** file resolution (for referencing an script via a network drive or any Samba-compatible device)
+    - File resolution with **missing file extensions**: `#include "~/docs/script3"` will e.g. be resolved  to `~/docs/scirpt3.au3`
+    - **HTTP/HTTPS** file resolution: `#include "http://example.com/my_script.au3"`
+    - **FTP/SFTP** file resolution: `#include "ftp://username:password@example.com/path/to/my/script.au3"`
+    - **SSH/SCP** file resolution: `#include "ssh://username:password@example.com:22/path/to/my_script.au3"`
+
+    Check out the article about the [Interpreter's extended features](Extended-Features) for more information on file resolution.
+
+- **Statement processors**<br/>Statement processors handle the processing of statement lines given that a specified regex expression is matched. The processors can hereby augment the AutoIt3 language with new keywords or constructs, e.g. `Try ... Catch ... EndTry`.
+
+- **Line processors**<br/>Line processors are statement processors which handle a script line if no other processor could handle them. These are the most flexible processors and are required if developers want to extend the current expression syntax (e.g. to incorporate pointers or inline lambda expressions).
+
+- **Function providers**<br/>Function providers[TODO]
+
 - **Macro providers**<br/>[TODO]
 
 [A tutorial on how to create such extensions can be found here](Tutorial-Create-Plugin).

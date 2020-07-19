@@ -29,23 +29,15 @@ EndFunc
 ```
 This table lists the execution results:
 
+| Execution Environment               | Screenshot                          |
+| ----------------------------------- | ----------------------------------- |
+| SciTE Editor (Ground Truth)         | ![](images/hello-world-scite.png)   |
+| Windows CMD                         | ![](images/hello-world-windows.png) |
+| Linux Mint 18 Sarah<br/>(Remote VM) | ![](images/hello-world-linux.png)   |
+| Linux WSL (Ubuntu)                  | ![](images/hello-world-wsl.png)     |
+| MacOS X Mojave<br/>(Local VM)       | ![](images/hello-world-macos.png)   |
 
-
-
-
-# TODO : there is a weird bug on non-windows systems with the `Stopwatch`-class. All timings below are fucked.
-
-
-
-| Execution Environment                     | Screenshot                          |
-| ----------------------------------------- | ----------------------------------- |
-| SciTE Editor (Ground Truth)               | ![](images/hello-world-scite.png)   |
-| Windows CMD                               | ![](images/hello-world-windows.png) |
-| Linux Mint 18 Sarah<br/>(Virtual Machine) | ![](images/hello-world-linux.png)   |
-| Linux WSL (Ubuntu)                        | ![](images/hello-world-wsl.png)     |
-| MacOS X Mojave<br/>(Virtual Machine)      | ![](images/hello-world-macos.png)   |
-
-At this point, one might rightfully wonder why it takes **three to eight seconds** to run a simple 'Hello World'-script!?
+At this point, one might rightfully wonder why it takes **three to six seconds** to run a simple 'Hello World'-script!?
 
 This is answered quite easily:
 
@@ -59,7 +51,7 @@ This is answered quite easily:
 
     ![](images/hello-world-telemetry-crop.png)
 
-    In which we can see that the parser takes over 80% of the time with the **initialization**. This includes (but is not limited to) constructing the abstract syntax tree and building the Type-2 LR-Parser used to analyze and parse expressions.
+    In which we can see that the parser takes over 2.6 seconds (78% of the total time) with the **initialization**. This includes (but is not limited to) constructing the abstract syntax tree and building the Type-2 LR-Parser used to analyze and parse expressions.
     Once the parser has been constructed, the performance drastically improves.
 
 
