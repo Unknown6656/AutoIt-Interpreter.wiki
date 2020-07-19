@@ -62,7 +62,7 @@ This project tries to follow the official [AutoIt3 Language Specification](https
 
 Most core functions have been implemented for Windows, Linux and MacOS ([see this tracking issue](/unknown6656/AutoIt-Interpreter/issues/9)). Some functions like COM-, or GUI-functions will most likely only be implemented for Windows-based platforms due to the required access to Win32-API functions.
 
-However, one future goal is to move away from Windows APIs towards cross-platform solutions - even if this might result in a loss of backwards compatibility.
+However, one future goal is to move away from Windows APIs towards cross-platform solutions — even if this might result in a loss of backwards compatibility.
 
 The [Features page](Features) contains a more detailed enumeration of all currently implemented AutoIt3 constructs and features. You can also check out the current [implementation status](/unknown6656/AutoIt-Interpreter/projects/1) of the AutoIt Interpreter.
 
