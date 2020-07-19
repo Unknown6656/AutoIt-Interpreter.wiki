@@ -33,7 +33,7 @@ This table lists the execution results:
 
 
 
-# TODO : there is a weird bug on non-windows system with the `Stopwatch`-class. All timings below are fucked.
+# TODO : there is a weird bug on non-windows systems with the `Stopwatch`-class. All timings below are fucked.
 
 
 
