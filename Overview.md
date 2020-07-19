@@ -12,7 +12,7 @@ The main goals of this repository are:
 
 ## 1. Platform Independence
 
-The AutoIt Interpreter is developed in C# and F# and is based on the [.NETCore Framework](https://dot.net). This means that the AutoIt Interpreter can target any Platform, which .NET also supports. These are namely Microsoft Windows, Linux, Apple MacOS, and Android.
+The AutoIt Interpreter is developed in C# and F# and is based on the [.NET Core Framework](https://dot.net). This means that the AutoIt Interpreter can target any Platform which also supports .NET. These are namely Microsoft Windows, Linux, MacOS, and Android.
 
 Most of the actual development has been taking place on a Windows-Platform, however, it has also been briefly tested on Linux and MacOS X.
 
@@ -28,6 +28,14 @@ Func PrintOS()
 EndFunc
 ```
 This table lists the execution results:
+
+
+
+
+
+# TODO : there is a weird bug on non-windows system with the `Stopwatch`-class. All timings below are fucked.
+
+
 
 | Execution Environment                     | Screenshot                          |
 | ----------------------------------------- | ----------------------------------- |
