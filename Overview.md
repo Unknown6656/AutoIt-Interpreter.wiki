@@ -34,6 +34,7 @@ This table lists the execution results:
 | SciTE Editor (Ground Truth)         | ![](images/hello-world-scite.png)   |
 | Windows CMD                         | ![](images/hello-world-windows.png) |
 | Linux Mint 18 Sarah<br/>(Remote VM) | ![](images/hello-world-linux.png)   |
+| Ubuntu 20 Focal                     | ![](images/hello-world-ubuntu.png)  |
 | Linux WSL (Ubuntu)                  | ![](images/hello-world-wsl.png)     |
 | MacOS X Mojave<br/>(Local VM)       | ![](images/hello-world-macos.png)   |
 

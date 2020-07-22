@@ -51,23 +51,20 @@ A tutorial on how to create any extension or plugin as listed above can be found
 
 ## Custom CLI Language Packs
 
-If you wish to add a new language pack to the interpreter, create a new JSON file and name it `lang-xx.json`, where `xx` is the two-digit country/language code.
-The JSON file must contain the `"meta"`- and `"strings"`-sections as follows:
+If you wish to add a new language pack to the interpreter, create a new YAML file and name it `lang-xx.yml`, where `xx` is the two-digit country/language code.
+The YAML file must contain the `"meta"`- and `"strings"`-sections as follows:
 
-```json
-{
-    "meta": {
-        "code": "xx",
-        "name": "my_language",
-        "beta": true
-    },
-    "strings": {
-        /* ... */
-    }
-}
+```yaml
+meta:
+    code: "xx"
+    name: "my_language"
+    beta: true
+    author: "my name"
+strings:
+    # ...
 ```
 
-Save the JSON language pack file to the folder "`lang/`" (relative to the `autoit3.dll`-binary) in order for them to be used by the Interpreter.
+Save the YAML language pack file to the folder "`lang/`" (relative to the `autoit3.dll`-binary) in order for them to be used by the Interpreter.
 The language pack can then be used as follows:
 
 ```bash
@@ -75,5 +72,5 @@ $ autoit3 -l xx [...]			# short version
 $ autoit3 --lang xx [...]		# long version
 ```
 
-A list of all required strings for a complete JSON language pack can be found inside existing language packs, e.g. inside `lang-en.json`.
+A list of all required strings for a complete YAML language pack can be found inside existing language packs, e.g. inside `lang-en.yml`.
 
