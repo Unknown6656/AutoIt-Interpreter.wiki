@@ -31,7 +31,19 @@ Let's go through the command line options one-by-one:
 | `-v`         | `--verbosity`     | `n`            | `q` (quiet)<br/>`n` (normal)<br/>`v` (verbose)        | [TODO]      |
 | `-l`         | `--lang`          | `"en"`         | `"en"`<br/>Other values depend on the language packs. | [TODO]      |
 
-<br/>
+All options can generally used as follows:
+
+```bash
+-o              # short option '-o'
+-ovalue         # short option '-o' with the value 'v' (if 'o' accepts a non-boolean value)
+-o value        # short option '-o' with the value 'value'
+-abC            # combination of boolean switches '-a', '-b' and '-C'
+--option value  # long option '--option' with the value 'value'
+--option=value  # long option '--option' with the value 'value'
+```
+
+
+
 
 ### Examples
 
@@ -71,20 +83,10 @@ The following commands use `autoit3` as a substitution for the commands `./autoi
 
 
 
+[TODO]
+
 ```
-    autoit3 -vq ~/Documents/my_script.au3
-    autoit3 -vq C:\User\Public\Script              (you can also omit the file extension)
-
-Run the interpreter in telemetry/full debugging mode:
-    autoit3 -t ~/Documents/my_script.au3
-    autoit3 -vv ~/Documents/my_script.au3
-
-Run a script which is not on the local machine:
-    autoit3 ""\\192.168.0.1\Public Documents\My Script.au3""
-    autoit3 https://example.com/my-script.au3
-    autoit3 ftp://username:password@example.com/path/to/script.au3
-    autoit3 ssh://username:password@example.com/~/Documents/my_script.au3
-    autoit3 scp://username:password@192.168.0.100:22/script.au3
+    
 
 Use an other display language than English for the interpreter:
     autoit3 -l fr C:\User\Public\Script.au3
