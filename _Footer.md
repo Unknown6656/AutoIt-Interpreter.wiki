@@ -6,12 +6,11 @@
 [Pull Requests](/Unknown6656/AutoIt-Interpreter/pulls) |
 [Projects](/Unknown6656/AutoIt-Interpreter/projects)
 
-<img src="images/works-on-my-machine.png" alt="Works on my machine" height="100px">
+--------------------
 
------
-
-[@Unknown6656](https://github.com/Unknown6656)<br/>
-[Twitter](https://twitter.com/Unknown6656)<br/>
-[Facebook](https://facebook.com/Unknown6656)<br/>
-[YouTube](https://youtube.com/Unknown6656)<br/>
+[![GitHub followers](https://img.shields.io/github/followers/unknown6656?style=social)](https://github.com/Unknown6656) |
+[![Twitter Follow](https://img.shields.io/twitter/follow/unknown6656?style=social)](https://twitter.com/Unknown6656) |
+[Facebook](https://facebook.com/Unknown6656) |
+[YouTube](https://youtube.com/Unknown6656) |
 [unknown6656.com](https://unknown6656.com)
+
