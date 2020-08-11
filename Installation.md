@@ -45,7 +45,7 @@ Verify that the Workloads `.NET desktop development` and`.NET Core cross-platfor
 
 Should you still require a preview version of the .NET Core Framework to be installed on your machine, follow the steps from the Section (1a) of this article.
 
-## 2) Download and Build
+## 2) Download and Build the AutoIt Interpreter
 
 To download the current version of the AutoIt Interpreter, go to the [releases tab of this repository](https://github.com/Unknown6656/AutoIt-Interpreter/releases) for the pre-compiled binaries. Otherwise clone the repository using your favourite Git client:
 
