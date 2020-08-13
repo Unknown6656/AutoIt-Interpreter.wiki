@@ -1,6 +1,4 @@
-![Banner image](images/banner.png)
-
-<br/>![Banner image](images/banner-features.png)
+![Banner image](images/banner.png)<br/>![Banner image](images/banner-features.png)
 
 
 
