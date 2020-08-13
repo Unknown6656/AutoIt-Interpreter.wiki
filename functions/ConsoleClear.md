@@ -1,3 +1,0 @@
-# `ConsoleClear`
-
-[⮨ Back to Home](../Home) | [⮜ Extended Features](../Extended-Features) | [⮜ Overview of extended functions](Overview)

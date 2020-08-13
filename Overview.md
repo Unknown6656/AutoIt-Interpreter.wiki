@@ -39,12 +39,12 @@ This table lists the execution results:
 | MacOS X Mojave<br/>(Local VM)       | ![](images/hello-world-macos.png)   |
 
 At this point, one might rightfully wonder why it takes **three to six seconds** to run a simple 'Hello World'-script!?
-
 This is answered quite easily:
 
 1. Most of these screenshots haven been taken from Virtual Machines with limited processing power and resources.
 
-2. By using the [command line option `-t`  (or `--telemetry`)](Usage) we can inspect why the interpreter takes this much time:
+2. Upon closer inspection, one can see that the timings are divided into `Total` and `Script`. These categories represent the total program runtime and the script execution time, respectively.
+    Using the [command line option `-t`  (or `--telemetry`)](Usage) we can inspect those timings in a more detailedno manner:
 
     ![](images/hello-world-telemetry.png)
 
@@ -52,10 +52,10 @@ This is answered quite easily:
 
     ![](images/hello-world-telemetry-crop.png)
 
-    In which we can see that the parser takes over 2.6 seconds (78% of the total time) with the **initialization**. This includes (but is not limited to) constructing the abstract syntax tree and building the Type-2 LR-Parser used to analyze and parse expressions.
+    In which we can see that the parser takes over 53% of the total time (~1.16 seconds in this example) with the **initialization**. This includes (but is not limited to) constructing the abstract syntax tree and building the Type-2 LR-Parser used to analyze and parse expressions.
     Once the parser has been constructed, the performance drastically improves.
 
-
+    Take a look at the article on the [Interpreter's extended features](Extended-Features) for more information about telemetry measurements.
 
 ## 2. Compatibility with the AutoIt3-Standard
 

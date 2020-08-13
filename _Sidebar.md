@@ -9,7 +9,7 @@
 - [Command Line Usage / Reference](Usage)
 - [Interpreter Features](Features)
 - [Extended Features](Extended-Features)
-    - [Function Refrence](functions/Overview)
+    - [Function Refrence](Functions-Overview)
 - [Extensibility](Extensibility)
 - [Tutorial: Developing your own Plugin](Tutorial-Create-Plugin)
 - [Contributing to the project](Contributing)

@@ -10,10 +10,12 @@ This article provides a general overview of features of the AutoIt-Interpreter w
 
 [TODO]
 
+## Telemetry
+
 ## Functions and APIs
 
 The Interpreter has a set of non-standard functions and APIs, which can be accessed using simple function calls.
-Refer to [this article for an overview of all functions and their usage.](functions/Overview)
+Refer to [this article for an overview of all functions and their usage.](Functions-Overview)
 
 ## Macros
 
