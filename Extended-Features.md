@@ -2,13 +2,23 @@
 
 [⮜ Usage](Features) | [⮨ Back to the Index](Home) | [➤ Extensibility](Extensibility)
 
-This article provides a general overview of features of the AutoIt-Interpreter which are not part of the official AutoIt standard.
+This article provides a general overview of features of the AutoIt-Interpreter which are not part of the official AutoIt standard. These features include:
+
+- Syntax Additions
+- File Resolution
+- Telemetry
+- Functions and APIs
+- Macros
+
+[TODO : add anchor links to items above]
 
 
 
 ## Syntax Additions
 
 [TODO]
+
+## File Resolution
 
 ## Telemetry
 
