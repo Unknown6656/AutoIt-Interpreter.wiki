@@ -1,5 +1,9 @@
 ![Banner image](images/banner.png)
 
+<br/>![Banner image](images/banner-features.png)
+
+
+
 # Welcome to the AutoIt-Interpreter Wiki!
 
 This repository is home to _two_ AutoIt Interpreter projects:
