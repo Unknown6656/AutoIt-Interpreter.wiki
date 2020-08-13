@@ -2,7 +2,7 @@
 
 [⮜ Usage](Features) | [⮨ Back to the Index](Home) | [➤ Extensibility](Extensibility)
 
-This article provides a general overview of features of the AutoIt-Interpreter which are not part of the .
+This article provides a general overview of features of the AutoIt-Interpreter which are not part of the official AutoIt standard.
 
 
 
@@ -13,8 +13,7 @@ This article provides a general overview of features of the AutoIt-Interpreter w
 ## Functions and APIs
 
 The Interpreter has a set of non-standard functions and APIs, which can be accessed using simple function calls.
-
-[This article contains an overview of all functions and their usage.](functions/Overview)
+Refer to [this article for an overview of all functions and their usage.](functions/Overview)
 
 ## Macros
 
