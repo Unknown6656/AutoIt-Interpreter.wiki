@@ -14,6 +14,7 @@
 - [Tutorial: Developing your own Plugin](Tutorial-Create-Plugin)
 - [Contributing to the project](Contributing)
 - [Useful Links / References](Links)
+- [Changelog](Changelog)
 - <TODO>
 
 <img src="images/works-on-my-machine.png" alt="Works on my machine" height="100px">

@@ -33,4 +33,5 @@ The following list represents the Wiki's structure:
 - [Tutorial: Developing your own Plugin](Tutorial-Create-Plugin)
 - [Contributing to the project](Contributing)
 - [Useful Links / References](Links)
+- [Changelog](Changelog)
 - <TODO>
