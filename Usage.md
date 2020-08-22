@@ -69,6 +69,18 @@ The following commands use `autoit3` as a substitution for the commands `./autoi
     $ autoit3 -vv ~/Documents/my_script.au3
     ```
 
+- Run the interpreter in interactive mode:
+
+    ```bash
+    $ autoit3 -m interactive
+    ```
+
+- Run the interpreter in view-only mode:
+
+    ```bash
+    $ autoit3 -m view ~/Documents/my_script.au3
+    ```
+
 - Run a script which is not located on the local machine:
 
     ```bash

@@ -4,11 +4,13 @@
 
 This article provides a general overview of features of the AutoIt-Interpreter which are not part of the official AutoIt standard. These features include:
 
-- Syntax Additions
-- File Resolution
-- Telemetry
-- Functions and APIs
-- Macros
+- [Syntax Additions](#syntax-additions)
+- [File Resolving](#file-resolving)
+- [Telemetry](#telemetry)
+- [Interactive mode](#interactive-mode)
+- [View-only mode](#view-only-mode)
+- [Functions and APIs](#functions-and-apis)
+- [Macros](#macros)
 
 [TODO : add anchor links to items above]
 
@@ -18,9 +20,13 @@ This article provides a general overview of features of the AutoIt-Interpreter w
 
 [TODO]
 
-## File Resolution
+## File Resolving
 
 ## Telemetry
+
+## Interactive mode
+
+## View-only mode
 
 ## Functions and APIs
 
