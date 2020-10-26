@@ -2,6 +2,7 @@
 [Wiki Home](Home) |
 [Repository Home](/Unknown6656/AutoIt-Interpreter/) |
 [Releases](/Unknown6656/AutoIt-Interpreter/releases) |
+[License](/Unknown6656/AutoIt-Interpreter/blob/daddy/LICENSE.md) |
 [Issues](/Unknown6656/AutoIt-Interpreter/issues) |
 [Pull Requests](/Unknown6656/AutoIt-Interpreter/pulls) |
 [Projects](/Unknown6656/AutoIt-Interpreter/projects)
