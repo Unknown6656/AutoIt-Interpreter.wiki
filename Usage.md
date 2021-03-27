@@ -2,21 +2,37 @@
 
 [⮜ Installation Guide](Installation) | [⮨ Back to the Index](Home) | [➤ Features](Features)
 
-The AutoIt Interpreter is mainly accessed via the command line. Executing the command `autoit3` on Windows (or `dotnet autoit3.dll` on non-Windows) without any arguments prints the following text:
+The AutoIt Interpreter is mainly accessed via the command line. Executing the command `autoit3` on Windows (or `dotnet autoit3.dll` on non-Windows) with the argument `--help` prints the following text:
 
 ```
 [...]
-COMMAND LINE OPTIONS:
-  -B, --no-banner        (Default: false) Suppress the banner. A verbosity level of 'q' will automatically set this flag.
-  -N, --no-plugins       (Default: false) Prevent the loading of interpreter plugins.
-  -s, --strict           (Default: false) Support only strict Au3-features and -syntax.
-  -e, --ignore-errors    (Default: false) Ignores syntax and evaluation errors during parsing (unsafe!).
-  -t, --telemetry        (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will automatically set this flag.
-  -v, --verbosity        (Default: n) The interpreter's verbosity level. (q=quiet, n=normal, v=verbose)
-  -l, --lang             (Default: en) The CLI language code to be used by the compiler.
-  --help                 Display this help screen.
-  --version              Display version information.
-  value pos. 0           Required. The file path to the AutoIt-3 script.
+  -m, --mode                (Default: normal) The program's execution mode. Possible values are 'view' (v), 'normal'
+                            (n), and 'interactive' (i). The default value is 'normal'. This will run the specified
+                            script. The value 'view' implies the flags '-B -s -v q' and indicates that the interpreter
+                            shall only display a syntax highlighted version of the script. The value 'interactive'
+                            starts the interactive AutoIt shell.
+  -N, --no-plugins          (Default: false) Prevents the loading of interpreter plugins/extensions.
+  -s, --strict              (Default: false) Indicates that only strict Au3-features and -syntaxes should be be
+                            supported (Extensions to the AutoIt language will be interpreted as errors).
+  -e, --ignore-errors       (Default: false) Ignores syntax and evaluation errors during parsing (unsafe!). This can
+                            lead to undefined and non-deterministic behaviour.
+  -t, --telemetry           (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will
+                            automatically set this flag.  NOTE: All telemetry data stays on this machine
+                            contrary to what this option might suggest. No part of the telemetry will be
+                            uploaded to an external (web)server.
+  -v, --verbose             (Default: false) Indicates that the interpreter should also print debug messages.
+  -u, --check-for-update    (Default: release) Specifies how the interpreter should check for software updates.
+                            Possible values are 'release' (default), 'beta', and 'none'. 'none' indicates that no
+                            updates shall be downloaded; 'beta' indicates that beta-releases should be included in the
+                            search for the newest update. Updates will be downloaded from the GitHub repository
+                            (https://github.com/Unknown6656/AutoIt-Interpreter/releases).
+  -l, --lang                (Default: en) The CLI language code to be used by the compiler shell. The default value is
+                            'en' for the English language.
+  --help                    Display this help screen.
+  --version                 Display version information.
+  value pos. 0              The AutoIt-3 script path. This can be a local file or a web resource
+                            (HTTP/HTTPS/SMB/FTP/SFTP/SCP/SSH/...).
+  --                        All subsequent arguments will be passed to the AutoIt-3 script.
 ```
 
 Let's go through the command line options one-by-one:
