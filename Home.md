@@ -1,4 +1,4 @@
-![Banner image](images/banner.png)<br/>![Banner image](images/banner-features.png)
+<img alt="Banner image" src="images/banner.png" width="700"/><br/><img alt="Banner image" src="images/banner-features.png" width="700"/>
 
 
 
