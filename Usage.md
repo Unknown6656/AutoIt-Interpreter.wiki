@@ -6,45 +6,45 @@ The AutoIt Interpreter is mainly accessed via the command line. Executing the co
 
 ```
 [...]
-  -m, --mode                (Default: normal) The program's execution mode. Possible values are 'view' (v), 'normal'
-                            (n), and 'interactive' (i). The default value is 'normal'. This will run the specified
-                            script. The value 'view' implies the flags '-B -s -v q' and indicates that the interpreter
-                            shall only display a syntax highlighted version of the script. The value 'interactive'
-                            starts the interactive AutoIt shell.
-  -N, --no-plugins          (Default: false) Prevents the loading of interpreter plugins/extensions.
-  -s, --strict              (Default: false) Indicates that only strict Au3-features and -syntaxes should be be
-                            supported (Extensions to the AutoIt language will be interpreted as errors).
-  -e, --ignore-errors       (Default: false) Ignores syntax and evaluation errors during parsing (unsafe!). This can
-                            lead to undefined and non-deterministic behaviour.
-  -t, --telemetry           (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will
-                            automatically set this flag.  NOTE: All telemetry data stays on this machine
-                            contrary to what this option might suggest. No part of the telemetry will be
-                            uploaded to an external (web)server.
-  -v, --verbose             (Default: false) Indicates that the interpreter should also print debug messages.
-  -u, --check-for-update    (Default: release) Specifies how the interpreter should check for software updates.
-                            Possible values are 'release' (default), 'beta', and 'none'. 'none' indicates that no
-                            updates shall be downloaded; 'beta' indicates that beta-releases should be included in the
-                            search for the newest update. Updates will be downloaded from the GitHub repository
-                            (https://github.com/Unknown6656/AutoIt-Interpreter/releases).
-  -l, --lang                (Default: en) The CLI language code to be used by the compiler shell. The default value is
-                            'en' for the English language.
-  --help                    Display this help screen.
-  --version                 Display version information.
-  value pos. 0              The AutoIt-3 script path. This can be a local file or a web resource
-                            (HTTP/HTTPS/SMB/FTP/SFTP/SCP/SSH/...).
-  --                        All subsequent arguments will be passed to the AutoIt-3 script.
+-m, --mode              (Default: normal) The program's execution mode. Possible values are 'view' (v), 'normal'
+                        (n), and 'interactive' (i). The default value is 'normal'. This will run the specified
+                        script. The value 'view' implies the flags '-B -s -v q' and indicates that the interpreter
+                        shall only display a syntax highlighted version of the script. The value 'interactive'
+                        starts the interactive AutoIt shell.
+-N, --no-plugins        (Default: false) Prevents the loading of interpreter plugins/extensions.
+-s, --strict            (Default: false) Indicates that only strict Au3-features and -syntaxes should be be
+                        supported (Extensions to the AutoIt language will be interpreted as errors).
+-e, --ignore-errors     (Default: false) Ignores syntax and evaluation errors during parsing (unsafe!). This can
+                        lead to undefined and non-deterministic behaviour.
+-t, --telemetry         (Default: false) Prints the interpreter telemetry. A verbosity level of 'n' or 'v' will
+                        automatically set this flag.  NOTE: All telemetry data stays on this machine
+                        contrary to what this option might suggest. No part of the telemetry will be
+                        uploaded to an external (web)server.
+-v, --verbose           (Default: false) Indicates that the interpreter should also print debug messages.
+-u, --check-for-update  (Default: release) Specifies how the interpreter should check for software updates.
+                        Possible values are 'release' (default), 'beta', and 'none'. 'none' indicates that no
+                        updates shall be downloaded; 'beta' indicates that beta-releases should be included in the
+                        search for the newest update. Updates will be downloaded from the GitHub repository
+                        (https://github.com/Unknown6656/AutoIt-Interpreter/releases).
+-l, --lang              (Default: en) The CLI language code to be used by the compiler shell. The default value is
+                        'en' for the English language.
+--help                  Display this help screen.
+--version               Display version information.
+value pos. 0            The AutoIt-3 script path. This can be a local file or a web resource
+                        (HTTP/HTTPS/SMB/FTP/SFTP/SCP/SSH/...).
+--                      All subsequent arguments will be passed to the AutoIt-3 script.
 ```
 
 Let's go through the command line options one-by-one:
 
 | Short option | Long option       | Default value  | Possible Values                                       | Description |
 | ------------ | ----------------- | -------------- | ----------------------------------------------------- | ----------- |
-| `-B`         | `--no-banner`     | (not provided) | (provided / not provided)                             | [TODO]      |
+| `-m`         | `--mode`          | `normal`       | `normal`, `view`, `interactive`                       | [TODO]      |
 | `-N`         | `--no-plugins`    | (not provided) | (provided / not provided)                             | [TODO]      |
 | `-s`         | `--strict`        | (not provided) | (provided / not provided)                             | [TODO]      |
 | `-e`         | `--ignore-errors` | (not provided) | (provided / not provided)                             | [TODO]      |
 | `-t`         | `--telemetry`     | (not provided) | (provided / not provided)                             | [TODO]      |
-| `-v`         | `--verbosity`     | `n`            | `q` (quiet)<br/>`n` (normal)<br/>`v` (verbose)        | [TODO]      |
+| `-v`         | `--verbose`       | (not provided) | (provided / not provided)                             | [TODO]      |
 | `-l`         | `--lang`          | `"en"`         | `"en"`<br/>Other values depend on the language packs. | [TODO]      |
 
 All options can generally used as follows:
@@ -60,7 +60,6 @@ All options can generally used as follows:
 
 
 
-
 ### Examples
 
 The following commands use `autoit3` as a substitution for the commands `./autoit3` (Linux and MacOS), `autoit3.exe` (Windows), or `dotnet autoit3.dll` (all Platforms). Please refer to [this article](Installation) for more information about the build and installation process.
@@ -68,21 +67,14 @@ The following commands use `autoit3` as a substitution for the commands `./autoi
 - Run the AutoIt Interpreter quietly (only print the script's output instead of a normal or debug log):
 
     ```bash
-    $ autoit3 -vq ~/Documents/my_script.au3
-    #         ^^^- sets the verbosity level to 'q' (quiet). This implicitly sets the flag '-B'/'--no-banner'
+    $ autoit3 ~/Documents/my_script.au3
     ```
-
+    
 - Run the AutoIt Interpreter in telemetry mode:
 
     ```bash
     $ autoit3 -t ~/Documents/my_script.au3	# enables telemetry output using the flag '-t'/'--telemetry'
     $ autoit3 -vn ~/Documents/my_script.au3	# enables telemetry implicitly using a verbosity level of 'n' (normal)
-    ```
-
-- Run the AutoIt Interpreter in full debug mode:
-
-    ```bash
-    $ autoit3 -vv ~/Documents/my_script.au3
     ```
 
 - Run the interpreter in interactive mode:
