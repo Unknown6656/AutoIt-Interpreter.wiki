@@ -121,13 +121,13 @@ Custom (native, aka. "built-in") functions can be provided as follows:
 
     The `RegisterFunction` method has the following overloads:
 
-    - **`void RegisterFunction(string, int, Func<CallFrame, Variant[], FunctionReturnValue>)`:**
+    - **`void RegisterFunction(string, int, Func<CallFrame, Variant[], FunctionReturnValue>)`:**<br/>
         This method takes 3 arguments: The function's name, the number of arguments which the function takes, and the function pointer.
-    - **`void RegisterFunction(string, int, Func<CallFrame, Variant[], FunctionReturnValue>, OS)`:**
+    - **`void RegisterFunction(string, int, Func<CallFrame, Variant[], FunctionReturnValue>, OS)`:**<br/>
         This method takes 4 arguments: The function's name, the number of arguments which the function takes, the function pointer, and the operating systems which the function supports (e.g. `OS.Any`, `OS.Windows`, `OS.UnixLike`, `OS.MacOS`, or `OS.Linux`).
-    - **`void RegisterFunction(string, int, int, Func<CallFrame, Variant[], FunctionReturnValue>, params Variant[])`:**
+    - **`void RegisterFunction(string, int, int, Func<CallFrame, Variant[], FunctionReturnValue>, params Variant[])`:**<br/>
         This method takes 5 arguments: The function's name, the minimum number of arguments which the function takes, the maximum number of function arguments, the function pointer, and the default parameters. The size of the default parameters array must match the difference between the minimum and maximum argument count.
-    - **`void RegisterFunction(string, int, int, Func<CallFrame, Variant[], FunctionReturnValue>, OS, params Variant[])`:**
+    - **`void RegisterFunction(string, int, int, Func<CallFrame, Variant[], FunctionReturnValue>, OS, params Variant[])`:**<br/>
         This method takes 6 arguments: The function's name, the minimum number of arguments which the function takes, the maximum number of function arguments, the function pointer, the operating systems which the function supports (e.g. `OS.Any`, `OS.Windows`, `OS.UnixLike`, `OS.MacOS`, or `OS.Linux`), and the default parameters. The size of the default parameters array must match the difference between the minimum and maximum argument count.
 
 4. Extend the function logic, e.g. as follows:
@@ -161,13 +161,92 @@ Custom (native, aka. "built-in") functions can be provided as follows:
 
 ## Custom Macros
 
+Macros are provided analogously to functions using a custom provider class.
+
+1. Create a new C# class file and replace the existing code with the following snippet:
+
+    ```csharp
+    using Unknown6656.AutoIt3.Extensibility;
+    using Unknown6656.AutoIt3.Runtime;
+    
+    namespace MyAutoIt3Plugin
+    {
+        public class MyMacros
+            : AbstractKnownMacroProvider
+        {
+            public MyMacros(Interpreter interpreter)
+                : base(interpreter)
+            {
+                RegisterMacro(nameof(MyMacro), MyMacro);
+            }
+    
+            private static Variant MyMacro(CallFrame frame)
+            {
+                Variant value = "Hello, World!"; // macro logic goes here
+    
+                return value;
+            }
+        }
+    }
+    ```
+
+    This code creates a new macro provider called `MyMacros`. The constructor of this macro provider registers the `MyMacro` function as a new macro. Macros with a constant value may also be registered with the `RegisterMacro(string name, Variant value)` method.
+
+2. Compile the project and place the resulting `.dll` file into the `plugins/` folder. The defined macro is now available from `.au3`-scripts and from the interactive shell:<br/>![](images/tutorial-plugins-6.png) 
+
 ## Custom Include Resolvers
+
+[TODO]
 
 ## Custom `#pragma` Preprocessors
 
+[TODO]
+
 ## Custom Directives
+
+[TODO]
 
 ## Custom Syntaxes
 
 [TODO]
 
+1. Create a new C# code file and name it `MySyntaxes`.
+
+2. Replace the existing code with the following:
+
+    ```csharp
+    using System.Text.RegularExpressions;
+    using Unknown6656.AutoIt3.Extensibility;
+    using Unknown6656.AutoIt3.Runtime;
+    
+    namespace MyAutoIt3Plugin
+    {
+        public class MyCustomSyntax
+            : AbstractStatementProcessor
+        {
+            public override Regex Regex { get; } = new(@"^:-?[\(\)]$", RegexOptions.Compiled);
+    
+    
+            public MyCustomSyntax(Interpreter interpreter)
+                : base(interpreter)
+            {
+            }
+    
+            public override FunctionReturnValue ProcessStatement(CallFrame frame, string statement)
+            {
+                if (statement is ":)" or ":-)")
+                    frame.Print("I'm happy!");
+                else if (statement is ":(" or ":-(")
+                    frame.Print("I'm sad!");
+    
+                return Variant.Zero;
+            }
+        }
+    }
+    ```
+
+    This class provides a custom syntax for expression statements. A statement processor must define the public property `Regex` which returns a regular expression for the recognized statement.  The method `ProcessStatement` is invoked by the interpreter every time a statement matches the specified regular expression. The example above prints the strings `"I'm happy!"` or `"I'm sad!"` depending on the processed line.
+
+3. Compile the project and place the resulting `.dll` file into the `plugins/` folder. The defined syntax is now available from `.au3`-scripts and from the interactive shell:<br/>![](images/tutorial-plugins-7.png)
+
+    The following screenshot shows the error message encountered when no plugin has been loaded handling the syntax `^:-?[\(\)]$`:<br/>![](images/tutorial-plugins-8.png)
