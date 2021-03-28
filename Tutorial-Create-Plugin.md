@@ -26,17 +26,16 @@ The following steps describe how a plugin provider is created:
     ![](images/tutorial-plugins-3.png)
 
 6. Replace the existing XML code with the following:
-
     ```xml
     <Project Sdk="Microsoft.NET.Sdk">
         <PropertyGroup>
             <TargetFramework>net5.0</TargetFramework>
             <Nullable>enable</Nullable>
             <OutDir><!--
-    			Replace this comment with the path to the "plugin/"-directory of the AutoIt Interpeter
-    			downloaded from https://github.com/Unknown6656/AutoIt-Interpreter/releases.
-    			This tutorial assumes the path to be "C:/Programs/AutoIt3/plugin/".
-    		--></OutDir>
+                Replace this comment with the path to the "plugin/"-directory of the AutoIt Interpeter
+                downloaded from https://github.com/Unknown6656/AutoIt-Interpreter/releases.
+                This tutorial assumes the path to be "C:/Programs/AutoIt3/plugin/".
+            --></OutDir>
             <LangVersion>preview</LangVersion>
             <Deterministic>true</Deterministic>
             <PublishTrimmed>true</PublishTrimmed>
@@ -51,23 +50,21 @@ The following steps describe how a plugin provider is created:
         <ItemGroup>
           <Reference Include="autoit3">
             <HintPath><!--
-    			Replace this comment with the path to the "autoit3.dll"-file of the AutoIt Interpeter
-    			downloaded from https://github.com/Unknown6656/AutoIt-Interpreter/releases.
-    			This tutorial assumes the path to be "C:/Programs/AutoIt3/autoit3.dll".
-    		--></HintPath>
+                Replace this comment with the path to the "autoit3.dll"-file of the AutoIt Interpeter
+                downloaded from https://github.com/Unknown6656/AutoIt-Interpreter/releases.
+                This tutorial assumes the path to be "C:/Programs/AutoIt3/autoit3.dll".
+            --></HintPath>
           </Reference>
         </ItemGroup>
     </Project>
     ```
 
 7. Open the existing `Class1.cs` file or a new class file using **Add > New Item > Class**. You may rename the code file e.g. to `Plugin.cs`. Replace the existing C# code with the following lines:
-
     ```csharp
     using Unknown6656.AutoIt3.Extensibility;
     
     [assembly: AutoIt3Plugin]
     ```
-
     These lines indicate that the plugin loader shall inspect the generated `.dll` plugin file and search for compatible plugin providers.
 
 8. Click on **Compile Project**.
