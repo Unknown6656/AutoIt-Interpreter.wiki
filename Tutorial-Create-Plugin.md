@@ -23,7 +23,7 @@ The following steps describe how a plugin provider is created:
 4. Click again on **Next** and select **.NET Core 5.0** (or above) as the target framework. Click on **Finish** to create the project.
 
 5. Inside the **Solution Explorer**, go to your project file (e.g. `MyAutoIt3Plugin`) and open the XML representation of the project file using a double click.
-    <img src="images/tutorial-plugins-3.png"/>
+    ![](images/tutorial-plugins-3.png)
 
 6. Replace the existing XML code with the following:
 
