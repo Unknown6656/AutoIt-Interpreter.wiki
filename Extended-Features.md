@@ -26,7 +26,7 @@ This article provides a general overview of features of the AutoIt-Interpreter w
 
 ## Interactive mode
 
-<video src="images/interactive-shell.mp4"></video>
+![]("images/interactive-shell.mp4")
 
 ## View-only mode
 
