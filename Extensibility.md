@@ -45,7 +45,7 @@ The AutoIt Interpreter currently supports a wide range of extensions / plugins:
 
 - **Macro providers**<br/>Macro providers work analogously to function providers. Instead of registering native functions, they can provide custom Macros to be used in any AutoIt script. The AutoIt Interpreter comes shipped with the class [`FrameworkMacros`](https://github.com/Unknown6656/AutoIt-Interpreter/blob/daddy/new/AutoItInterpreter/Extensibility/Plugins.Au3Framework.Macros.cs) which provides (nearly) all macros specified in the [official AutoIt3 Macro Reference](https://www.autoitscript.com/autoit3/docs/macros.htm).
 
-A tutorial on how to create any extension or plugin as listed above can be found [here](Tutorial-Create-Plugin) — except for custom language packs: please refer to the following section for instructions on how to create them.
+**A tutorial on how to create any extension or plugin as listed above can be found [here](Tutorial-Create-Plugin)** — except for custom language packs: please refer to the following section for instructions on how to create them.
 
 
 
